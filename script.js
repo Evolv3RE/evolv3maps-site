@@ -2,7 +2,7 @@
 if (!window.mapboxgl) {
   console.error('Mapbox GL JS failed to load.');
 } else {
-  mapboxgl.accessToken = 'pk.eyJ1IjoiZXZvbHZlMSIsImEiOiJjbWQzZWwzZW4wNDB6MmpxNGl3dGNqODBkIn0.s-8k7OStBDRIC7SSFb6wKQ';
+  mapboxgl.accessToken = 'pk.eyJ1IjoiZXZvbHZlMSIsImEiOiJjbW0wemducmswNDlnMnFxNHY3a2g4NTc1In0.9eNSC-0ow5tfCymvfXsXZA';
   const map = new mapboxgl.Map({
     container: 'map',
     style: 'mapbox://styles/mapbox/satellite-streets-v12',
